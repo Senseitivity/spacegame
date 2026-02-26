@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Space Industry Updates | Global Space Industry Atlas</title>
+  <meta name="description" content="Quarterly update log with links to primary and institutional sources for the global space industry." />
+  <meta name="keywords" content="space industry news, space economy updates, quarterly space sector updates" />
+  <link rel="stylesheet" href="../css/site.css" />
+</head>
+<body>
+<header>
+  <div class="wrap topbar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div>
+        <strong>Global Space Industry Atlas</strong>
+        <small>Educational, neutral, data-linked</small>
+      </div>
+    </div>
+    <nav aria-label="Primary navigation">
+      <a href="../index.html" data-page="index.html">Home</a><a href="../pages/introduction-to-the-space-industry.html" data-page="introduction-to-the-space-industry.html">Introduction</a><a href="../pages/market-size-and-economic-impact.html" data-page="market-size-and-economic-impact.html">Market</a><a href="../pages/key-industry-segments.html" data-page="key-industry-segments.html">Segments</a><a href="../pages/major-global-regions.html" data-page="major-global-regions.html">Regions</a><a href="../pages/regulatory-and-policy-landscape.html" data-page="regulatory-and-policy-landscape.html">Regulation</a><a href="../pages/technological-foundations-of-space-systems.html" data-page="technological-foundations-of-space-systems.html">Technology</a><a href="../pages/investment-landscape-in-the-space-sector.html" data-page="investment-landscape-in-the-space-sector.html">Investments</a><a href="../pages/challenges-and-risks-in-the-space-industry.html" data-page="challenges-and-risks-in-the-space-industry.html">Risks</a><a href="../pages/future-outlook-for-the-space-economy.html" data-page="future-outlook-for-the-space-economy.html">Future</a><a href="../pages/updates.html" data-page="updates.html">Updates</a><a href="../pages/references-and-sources.html" data-page="references-and-sources.html">Sources</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<div class="breadcrumbs">
+  <a href="../index.html">Home</a> / <span>Updates</span>
+</div>
+
+<section class="panel">
+  <h1>Updates</h1>
+  <p>
+    This archive is updated on a quarterly cadence. Items are intentionally short and link to primary or institutional sources.
+    Filtering is reserved for a future iteration; the page already contains the structural hooks (category dropdown and tags in the data model).
+  </p>
+  <div class="meta">
+    <span class="badge">Last updated: <span data-last-updated-from="../data/updates.json">—</span></span>
+    <span class="badge">Shortcut: <span class="kbd">/</span> to search</span>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="searchrow" aria-label="Updates search controls">
+    <select id="updatesCategory" aria-label="Category (reserved for later)" disabled>
+      <option value="all">All categories (filter coming later)</option>
+    </select>
+    <input id="updatesSearch" type="search" placeholder="Search updates…" aria-label="Search updates" />
+  </div>
+  <hr />
+  <div id="updatesList">
+    <!-- JS-free fallback content will be injected at build time in later iterations.
+         For now, this list is maintained manually or by updating /data/updates.json and extending site.js to render it. -->
+    <div class="update card" data-tags="">
+      <h3>Template item <span class="badge">example</span></h3>
+      <p class="small">Date: YYYY-MM-DD</p>
+      <p class="small">Replace this with a quarterly update. Prefer primary sources.</p>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>How to update</h2>
+  <ol class="small">
+    <li>Edit <span class="kbd">/data/updates.json</span> and add items.</li>
+    <li>Update the “last_updated” field.</li>
+    <li>Optionally, later we will enable automatic rendering of the JSON items into this page.</li>
+  </ol>
+</section>
+</main>
+<footer>
+  <div class="wrap footergrid">
+    <div>
+      <div><strong>Disclaimer</strong>: Educational content only. Not investment advice. All rights reserved.</div>
+      <div class="small">Data files in <span class="kbd">/data</span> are intentionally blocked from indexing; pages are intended for indexing.</div>
+    </div>
+    <div class="small">
+      <div>Last build: 2026-02-26 (Europe/Berlin)</div>
+      <div><a href="../pages/references-and-sources.html">References & Sources</a></div>
+    </div>
+  </div>
+</footer>
+<script src="../js/site.js"></script>
+</body>
+</html>

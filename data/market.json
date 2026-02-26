@@ -1,0 +1,77 @@
+{
+  "last_updated": "2026-02-26",
+  "global_estimates": [
+    {
+      "year": 2020,
+      "value_usd_billion": 447,
+      "source_id": "SF-SPACE-REPORT-2021Q2-2021-07-15"
+    },
+    {
+      "year": 2021,
+      "value_usd_billion": 469,
+      "source_id": "SF-SPACE-REPORT-2022Q2-2022-07-27"
+    },
+    {
+      "year": 2022,
+      "value_usd_billion": 531,
+      "source_id": "SF-SPACE-REPORT-2024Q2-2024-07-18",
+      "notes": "revised 2022 sum reported in 2024 release"
+    },
+    {
+      "year": 2023,
+      "value_usd_billion": 570,
+      "source_id": "SF-SPACE-REPORT-2024Q2-2024-07-18"
+    },
+    {
+      "year": 2024,
+      "value_usd_billion": 613,
+      "source_id": "SF-SPACE-REPORT-2025Q2-2025-07-22"
+    }
+  ],
+  "gov_vs_commercial": [
+    {
+      "year": 2022,
+      "commercial_usd_billion": 427.6,
+      "government_usd_billion": 118.39999999999998,
+      "source_id": "SF-SPACE-REPORT-2023Q2-2023-07-25",
+      "notes": "uses 2022 total $546B from 2023 release (pre-revision)"
+    },
+    {
+      "year": 2023,
+      "commercial_usd_billion": 445,
+      "government_usd_billion": 125,
+      "source_id": "SF-SPACE-REPORT-2024Q2-2024-07-18"
+    },
+    {
+      "year": 2024,
+      "commercial_usd_billion": 481,
+      "government_usd_billion": 132,
+      "source_id": "SF-SPACE-REPORT-2025Q2-2025-07-22"
+    }
+  ],
+  "commercial_subsectors_2023": {
+    "total_commercial_usd_billion": 445,
+    "pnt_usd_billion": 209,
+    "source_id": "SF-SPACE-REPORT-2024Q2-2024-07-18"
+  },
+  "methodology_contrast": [
+    {
+      "metric": "OECD government space budgets (conservative)",
+      "year": 2022,
+      "value_usd_billion": 75,
+      "source_id": "OECD-SPACE-ECONOMY-IN-FIGURES-2023"
+    }
+  ],
+  "projections": [
+    {
+      "horizon_year": 2032,
+      "value_usd_trillion": 1.0,
+      "source_id": "SF-SPACE-REPORT-2025Q2-2025-07-22"
+    },
+    {
+      "horizon_year": 2035,
+      "value_usd_trillion": 1.8,
+      "source_id": "WEF-SPACE-2024"
+    }
+  ]
+}

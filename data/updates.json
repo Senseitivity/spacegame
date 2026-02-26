@@ -1,0 +1,13 @@
+{
+  "last_updated": "2026-02-26",
+  "items": [
+    {
+      "date": "YYYY-MM-DD",
+      "title": "Topic headline",
+      "summary": "One-sentence summary with a reputable source link.",
+      "url": "https://example.com",
+      "source_id": "",
+      "tags": []
+    }
+  ]
+}

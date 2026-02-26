@@ -1,0 +1,113 @@
+{
+  "last_updated": "2026-02-26",
+  "sources": [
+    {
+      "id": "SF-SPACE-REPORT-2025Q2-2025-07-22",
+      "title": "The Space Report 2025 Q2 Highlights Record $613 Billion Global Space Economy for 2024",
+      "publisher": "Space Foundation",
+      "year": 2025,
+      "url": "https://www.spacefoundation.org/2025/07/22/the-space-report-2025-q2/",
+      "type": "institutional-press-release",
+      "tier": 2
+    },
+    {
+      "id": "SF-SPACE-REPORT-2024Q2-2024-07-18",
+      "title": "Space Foundation Announces $570B Space Economy in 2023",
+      "publisher": "Space Foundation",
+      "year": 2024,
+      "url": "https://www.spacefoundation.org/2024/07/18/the-space-report-2024-q2/",
+      "type": "institutional-press-release",
+      "tier": 2
+    },
+    {
+      "id": "SF-SPACE-REPORT-2023Q2-2023-07-25",
+      "title": "The Space Report 2023 Q2: annual growth of global space economy to $546B",
+      "publisher": "Space Foundation",
+      "year": 2023,
+      "url": "https://www.spacefoundation.org/2023/07/25/the-space-report-2023-q2/",
+      "type": "institutional-press-release",
+      "tier": 2
+    },
+    {
+      "id": "SF-SPACE-REPORT-2022Q2-2022-07-27",
+      "title": "The Space Report 2022 Q2: global space economy hit $469B in 2021",
+      "publisher": "Space Foundation",
+      "year": 2022,
+      "url": "https://www.spacefoundation.org/2022/07/27/the-space-report-2022-q2/",
+      "type": "institutional-press-release",
+      "tier": 2
+    },
+    {
+      "id": "SF-SPACE-REPORT-2021Q2-2021-07-15",
+      "title": "The Space Report 2021 Q2: Global space economy rose to $447B in 2020",
+      "publisher": "Space Foundation",
+      "year": 2021,
+      "url": "https://www.spacefoundation.org/2021/07/15/global-space-economy-rose-to-447b-in-2020-continuing-five-year-growth/",
+      "type": "institutional-press-release",
+      "tier": 2
+    },
+    {
+      "id": "OECD-SPACE-ECONOMY-IN-FIGURES-2023",
+      "title": "The Space Economy in Figures",
+      "publisher": "OECD",
+      "year": 2023,
+      "url": "https://www.oecd.org/en/publications/the-space-economy-in-figures_fa5494aa-en.html",
+      "type": "institutional-report",
+      "tier": 1
+    },
+    {
+      "id": "ESA-REPORT-SPACE-ECONOMY-2024",
+      "title": "ESA Report on the Space Economy 2024",
+      "publisher": "European Space Agency (ESA)",
+      "year": 2024,
+      "url": "https://space-economy.esa.int/documents/b61btvmeaf6Tz2osXPu712bL0dwO3uqdOrFAwNTQ.pdf",
+      "type": "institutional-report",
+      "tier": 1
+    },
+    {
+      "id": "WEF-SPACE-2024",
+      "title": "Space: The $1.8 Trillion Opportunity for Global Economic Growth",
+      "publisher": "World Economic Forum (with McKinsey)",
+      "year": 2024,
+      "url": "https://www3.weforum.org/docs/WEF_Space_2024.pdf",
+      "type": "institutional-report",
+      "tier": 2
+    },
+    {
+      "id": "UNOOSA-OUTER-SPACE-TREATY",
+      "title": "Outer Space Treaty (1967)",
+      "publisher": "UNOOSA",
+      "year": 1967,
+      "url": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+      "type": "treaty-text",
+      "tier": 1
+    },
+    {
+      "id": "ITU-REGULATION-OF-SATELLITE-SYSTEMS",
+      "title": "Regulation of satellite systems",
+      "publisher": "ITU",
+      "year": null,
+      "url": "https://www.itu.int/en/mediacentre/backgrounders/Pages/Regulation-of-Satellite-Systems.aspx",
+      "type": "institutional-backgrounder",
+      "tier": 1
+    },
+    {
+      "id": "NASA-FY2024-FACT-SHEET",
+      "title": "NASA Fiscal Year 2024 Agency Fact Sheet",
+      "publisher": "NASA",
+      "year": 2023,
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/fiscal-year-2024-nasa-agency-fact-sheet.pdf",
+      "type": "government-document",
+      "tier": 1
+    },
+    {
+      "id": "REUTERS-SPACEX-IPO-2026-01-28",
+      "title": "SpaceX weighs June 2026 IPO, FT reports (Reuters)",
+      "publisher": "Reuters",
+      "year": 2026,
+      "url": "https://www.reuters.com/science/spacex-weighs-june-2026-ipo-15-trillion-valuation-ft-reports-2026-01-28/",
+      "type": "news-report",
+      "tier": 3
+    }
+  ]
+}
